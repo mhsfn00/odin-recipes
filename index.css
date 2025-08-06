@@ -1,0 +1,28 @@
+.thumbnail {
+    width: 150px;
+}
+
+li {
+    display: block;
+}
+
+a {
+    display: flex;
+    margin: 20px;
+    text-decoration: none;
+}
+
+a:hover {
+    background: radial-gradient(#ffffff, #FFF6EF);
+    border: 1px solid #ffffff;
+}
+
+p {
+    width: 100%;
+    padding: 0 15px;
+    font-size: 20px;
+}
+
+ul {
+    margin-top: 60px;
+}

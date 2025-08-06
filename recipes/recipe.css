@@ -1,0 +1,17 @@
+img {
+    display: block;
+    width: 300px;
+    margin: 10px auto;
+}
+
+strong {
+    font-size: 14px;
+}
+
+::marker {
+    font-weight: 700;
+}
+
+p {
+    text-align: justify;
+}
